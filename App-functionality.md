@@ -4,7 +4,8 @@
 * Adding labels to notes
 * Deleting labels 
 
-Notes contains title and content
+Each note = title + content
+
 # Optional:
 * Markdown support
 * Seach by title
