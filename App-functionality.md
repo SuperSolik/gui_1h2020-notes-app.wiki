@@ -1,4 +1,4 @@
-# Required features
+## Required features
 * Creating/deleting notes
 * Editing notes 
 * Adding labels to notes
@@ -6,6 +6,6 @@
 
 Each note = title + content
 
-# Optional:
+## Optional:
 * Markdown support
 * Seach by title
